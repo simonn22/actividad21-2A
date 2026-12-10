@@ -21,7 +21,7 @@ plugins:             [jekyll-paginate, jekyll-sitemap, jekyll-feed, jekyll-seo-t
 
 # Customise atom feed settings (this is where Jekyll-Feed gets configuration information)
 url: "https://simonn22.github.io"
-baseurl: "/actividad21-2A"
+baseurl: ""
 
 title: "actividad21-2A"
 description: >-
@@ -31,3 +31,8 @@ description: >-
 # RSS 2.0 can be used instead of Atom by uncommenting following two lines
 #feed:
 #  path: rss-feed.xml
+
+exclude:
+  - vendor/
+  - docs/
+  - amplify.yml
