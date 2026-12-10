@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+	<channel>
+		<title>actividad21-2A</title>
+		<description>Blog de prácticas del módulo Implantación de Aplicaciones Web: servidores web, contenedores y despliegue.</description>
+		<link></link>
+		<atom:link href="/rss-feed.xml" rel="self" type="application/rss+xml" />
+		
+			<item>
+				<title>Tarea 1B: Implantación de Aplicaciones Web (IAW)</title>
+				
+					<dc:creator>Simón Jiménez</dc:creator>
+				
+				
+					<description>&lt;p&gt;En esta práctica correspondiente a la actividad 1B del módulo de &lt;strong&gt;Implantación de Aplicaciones Web (IAW)&lt;/strong&gt; de 2.º de ASIR, se amplía el trabajo previo sobre sitios web estáticos profundizando en la personalización y estructura del proyecto. El objetivo es organizar de forma coherente las distintas secciones, plantillas y recursos del sitio para lograr una publicación limpia y mantenible.&lt;/p&gt;
+</description>
+				
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0100</pubDate>
+				<link>https://simonn22.github.io/tarea-1b-iaw</link>
+				<guid isPermaLink="true">https://simonn22.github.io/tarea-1b-iaw</guid>
+			</item>
+		
+			<item>
+				<title>Tarea 1A: Implantación de Aplicaciones Web (IAW)</title>
+				
+					<dc:creator>Simón Jiménez</dc:creator>
+				
+				
+					<description>&lt;p&gt;En esta práctica correspondiente a la actividad 1A del módulo de &lt;strong&gt;Implantación de Aplicaciones Web (IAW)&lt;/strong&gt; de 2.º de ASIR, se aborda el despliegue y la publicación de contenidos en un entorno web funcional. El objetivo principal es comprender cómo se estructuran, configuran y sirven aplicaciones y sitios estáticos o dinámicos desde un servidor preparado para producción o pruebas.&lt;/p&gt;
+</description>
+				
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0100</pubDate>
+				<link>https://simonn22.github.io/tarea-1a-iaw</link>
+				<guid isPermaLink="true">https://simonn22.github.io/tarea-1a-iaw</guid>
+			</item>
+		
+			<item>
+				<title>¿De qué va el módulo?</title>
+				
+					<dc:creator>Simón Jiménez</dc:creator>
+				
+				
+					<description>&lt;p&gt;El módulo de Implantación de Aplicaciones Web (IAW) en 2.º de ASIR se centra en instalar, configurar, administrar y asegurar entornos web completos, desde el servidor hasta la lógica de aplicación.&lt;/p&gt;
+</description>
+				
+				<pubDate>Mon, 16 Nov 2026 00:00:00 +0100</pubDate>
+				<link>https://simonn22.github.io/de-que-va-el-modulo</link>
+				<guid isPermaLink="true">https://simonn22.github.io/de-que-va-el-modulo</guid>
+			</item>
+		
+	</channel>
+</rss>

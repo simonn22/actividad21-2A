@@ -1,19 +1,20 @@
 ---
 layout: page
-title: Welcome to Lagrange!
-permalink: /about
+title: Sobre mí
+permalink: /about.html
 ---
 
-Lagrange is a minimalist Jekyll theme. The purpose of this theme is to provide a simple, clean, content-focused blogging platform for your personal site or blog. Below you can find everything you need to get started.
+![Foto de Simón Jiménez]({{ site.baseurl }}/assets/img/me.png)
 
-### Getting Started
+Soy Simón, alumno de 2º de ASIR. En este blog documento las prácticas de servidores web, contenedores y despliegue continuo.
 
-[Getting Started]({{ site.github.url }}{% post_url 2015-10-10-getting-started %}): getting started with installing Lagrange, whether you are completely new to using Jekyll, or simply just migrating to a new Jekyll theme.
+**Tecnologías con las que trabajo:** Linux, Apache2, Nginx, Docker y Git.
 
-### Example Content
+## Perfil Técnico e Infraestructura
+- **Sistemas y Redes:** Administración de entornos Linux (**Fedora KDE**, **Ubuntu Server**, Debian), gestión de redes, *subnetting* y configuración de dispositivos Cisco.
+- **Despliegue y Servicios:** Gestión de mi propio servidor *homelab* mediante **Docker** y **Nginx** (Nextcloud, Jellyfin, Immich, Pi-hole), priorizando el software libre y el control local sobre los datos.
+- **Hardware:** Montaje y optimización de equipos.
 
-[Text and Formatting]({{ site.github.url }}{% post_url 2014-01-01-text-formatting-examples %})
-
-### Questions?
-
-This theme is completely free and open source software. You may use it however you want, as it is distributed under the [MIT License](http://choosealicense.com/licenses/mit/). If you are having any problems, any questions or suggestions, feel free to [tweet at me](https://twitter.com/intent/tweet?text=My%question%about%Lagrange%is:%&amp;via=paululele), or [file a GitHub issue](https://github.com/lenpaul/lagrange/issues/new).
+## Intereses y Cultura
+- **Aficiones técnicas y creativas:** Iniciación en el vuelo de drones *micro FPV* (ELRS y simuladores).
+- **Propiedad y Cultura:** Defensor del formato físico y de la propiedad real de los contenidos. Colecciono vinilos (**Audio-Technica AT-LP60XBT**), escucho hip-hop y rap y disfruto de los videojuegos en PC y VR.

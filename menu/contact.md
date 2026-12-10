@@ -1,7 +1,21 @@
 ---
 layout: page
-title: Contact
-permalink: /contact
+title: Contacto
+permalink: /contact.html
 ---
 
-If you are having any problems, any questions or suggestions, feel free to [tweet at me](https://twitter.com/intent/tweet?text=%40paululele), or [file a GitHub issue](https://github.com/lenpaul/lagrange/issues/new)
+## ¿Cómo contactar conmigo?
+
+Si has detectado un error puedes escribirme por cualquiera de estos medios:
+
+- **GitHub**: [simonn22](https://github.com/simonn22)
+- **Correo electrónico**: indica en el asunto el tema o tarea a la que te refieres para responderte más rápido.
+
+---
+
+### Canales y disponibilidad
+
+| Canal | Uso recomendado | Tiempo de respuesta |
+| :--- | :--- | :--- |
+| GitHub | Dudas técnicas, erratas o mejoras en los apuntes | Variable |
+| Correo electrónico | Consultas generales o compartición de material | Habitual |
